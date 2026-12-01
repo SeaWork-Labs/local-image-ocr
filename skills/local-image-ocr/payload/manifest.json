@@ -1,0 +1,7 @@
+{
+  "name": "local-image-ocr",
+  "version": "1.0.9",
+  "type": "skill",
+  "assetId": "os_5d87f645cf205fb8",
+  "changelog": "1.0.9: 补介绍与示例问法(SEO长尾): description/description_zh 改为SEO 式长句并堆叠场景/同义/长尾触发词, description_en 同步; 新增 examples_zh/examples_en 各 3 条(市场卡片示例问法); 1.0.8: 优化检索描述(竞品散文式): description/description_zh 改为'能力长句 + 当用户…时使用 + 触发词枚举'并保持一致, 补用户口语与同义词, 提升开放平台市场可搜性; 1.0.7: 优化检索描述: description 改四段式(触发场景/能力与环境/触发词枚举(中英)/优先级指令), 补用户口语与同义触发词, 提升开放平台可搜性; 1.0.6: 工具脚本: 失败时结果 JSON 新增 error 字段携带 stderr 末尾错误行(此前只读 JSON 拿不到失败原因); toolkit 另修透传参数被 argparse 拦截(手工剥 --fb-*, 未声明选项如 --start 不再 unrecognized arguments)——SeaWork 36 技能全量实测反馈; 1.0.5: env_check 修复: 运行时缺失问题只在安装后复查仍缺失才记录(旧逻辑安装前无条件先记, 装机成功也 rc=1——装机实测 2 例); rt 解压后存在性断言带退避重试(大包 AV 扫描/刷盘可见性滞后); rt 按包粒度装/跳过(缺哪个包的文件只装那个包, 不再全量重下)——SeaWork 全量装机实测; 1.0.4: env_check 缓存写入改 O_EXCL 锁文件+锁内合并+临时文件原子替换, 修复多进程并行装机互相覆写 v5_paths.json(实测 22 条目被覆写成 1)——SeaWork 全量装机实测; 1.0.3: env_check 选盘只认本地固定盘(DRIVE_FIXED), 修复网络盘剩余空间最大被选中导致 SUI 找不到应用(rc=2)——SeaWork 全量装机实测; 1.0.2: DEPENDENCIES 补齐 rt_cuda(SUI GUI 需要 ORT); 1.0.1: 修复 env_check 运行时包名双重前缀; 大文件分段并行下载+断点续传+逐段重试; 首版: 本地离线图片文字识别(rapidocr); env_check 环境自检+依赖自动安装; smoke_test 零依赖自检; SUI 工作台+agent 反馈参数"
+}
